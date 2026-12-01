@@ -15,6 +15,11 @@ Joshen Drew M. Abelinde | Developer A | [Abelinde](Joshen16)
 
 Rick Daniel M. Calawag  | Developer B | [Calawag](RickCalawag)
 
+## Tools 
+**GitHub** for branches, pull requests, and code reviews 
+**VS Code** for editing Markdown and checking files locally
+**Git CLI** for tracking branch history and resolving conflicts
+
 ## Contact
 
 Ask us questions through the Issues tab.
