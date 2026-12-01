@@ -19,11 +19,10 @@ I am Joshen Drew M. Abelinde from 9-Sodium
 
 ## Members
 
-Name                    | Role        | Github Username
-
-Joshen Drew M. Abelinde | Developer A | [Abelinde](Joshen16)
-
-Rick Daniel M. Calawag  | Developer B | [Calawag](RickCalawag)
+|Name                    | Role        | Github Username|
+| --- | --- |
+|Joshen Drew M. Abelinde | Developer A | [Abelinde](Joshen16)|
+|Rick Daniel M. Calawag  | Developer B | [Calawag](RickCalawag)|
 
 ## Schedule 
 
