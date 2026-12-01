@@ -4,6 +4,8 @@
 
 This repository is for our branching and merge conflict activity.
 
+My course is CS3, my instructor is sir Kyle Enorio and I am from Sodium 
+
 ## Members
 
 Name                    | Role        | Github Username
