@@ -4,7 +4,7 @@
 
 This repository is for our branching and merge conflict activity.
 
-I am Joshen Drew M. Abelinde, 9-Sodium
+I am Joshen Drew M. Abelinde from 9-Sodium
 ## Members
 
 Name                    | Role        | Github Username
