@@ -1,6 +1,17 @@
 # Abelinde_Calawag_FA4_Sodium
 # Dogie
 ## About
+
 This repository is for our branching and merge conflict activity.
+
+## Members
+
+Name                    | Role        | Github Username
+
+Joshen Drew M. Abelinde | Developer A | [Abelinde](Joshen16)
+
+Rick Daniel M. Calawag  | Developer B | [Calawag](RickCalawag)
+
 ## Contact
+
 Ask us questions through the Issues tab.
