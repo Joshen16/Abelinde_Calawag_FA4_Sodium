@@ -4,6 +4,7 @@
 
 This repository is for our branching and merge conflict activity.
 
+I am Joshen Drew M. Abelinde from 9-Sodium
 ## Members
 
 Name                    | Role        | Github Username
@@ -21,3 +22,5 @@ Ask us questions through the Issues tab.
 1. I want to learn how to use **github**.
 2. How to work **simultaneously**.
 3. How to **fix** problems when merging pull requests
+
+
