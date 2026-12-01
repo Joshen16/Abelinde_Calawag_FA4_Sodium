@@ -1,14 +1,6 @@
 # Abelinde_Calawag_FA4_Sodium
 # Dogie
 
-## Table of Contents
-- [About](#about)
-- [Members](#members)
-- [Tools We Use](#tools)
-- [Meeting Schedule](#schedule)
-- [Contact](#contact)
-- [Learning Goals](#learning-goals)
-
 ## About
 
 This repository is for our branching and merge conflict activity.
