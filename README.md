@@ -15,3 +15,9 @@ Rick Daniel M. Calawag  | Developer B | [Calawag](RickCalawag)
 ## Contact
 
 Ask us questions through the Issues tab.
+
+## Learning Goals
+
+1. I want to learn how to use **github**.
+2. How to work **simultaneously**.
+3. How to **fix** problems when merging pull requests
