@@ -1,6 +1,15 @@
 # Abelinde_Calawag_FA4_Sodium
 # Dogie
 ## About
+
 This repository is for our branching and merge conflict activity.
+
 ## Contact
+
 Ask us questions through the Issues tab.
+
+## Learning Goals
+
+1. I want to learn how to use **github**.
+2. How to work **simultaneously**.
+3. How to **fix** problems when merging pull requests
