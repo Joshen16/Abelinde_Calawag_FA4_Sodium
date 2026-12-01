@@ -15,6 +15,11 @@ Joshen Drew M. Abelinde | Developer A | [Abelinde](Joshen16)
 
 Rick Daniel M. Calawag  | Developer B | [Calawag](RickCalawag)
 
+## Schedule 
+| Day       | Time |
+| Monday    | 4:00 PM – 5:00 PM |
+| Wednesday | 4:30 PM – 5:30 PM |
+
 ## Contact
 
 Ask us questions through the Issues tab.
